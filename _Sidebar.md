@@ -1,6 +1,6 @@
 * [Home]
 * Materials
-  * [Project Inception](https://github.com/talgarusi/Itorerut-Project/wiki/Project-Inception-Planning-Page)
+  * [Project Inception](https://github.com/moshena/flow-cham-scan-/wiki/Project-Inception)
 * Iterations
   * [Iteration 0 - ZFR](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-0--ZFR)
   * [Iteration 1 - MVP](https://github.com/talgarusi/Itorerut-Project/wiki/Iteration-1---MVP)
