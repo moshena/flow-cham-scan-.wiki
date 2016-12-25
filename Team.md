@@ -2,7 +2,7 @@
 
 ## Team Members
 <a href="https://github.com/talgarusi">
-<img src="https://scontent.fhfa2-1.fna.fbcdn.net/hphotos-xpa1/v/t1.0-9/936142_10201056445990333_1855379326_n.jpg?oh=90669714b7d721261a76d5e22dc34fa4&oe=578DD348" alt="Tal Garusi" width="100" height="100">
+<img src="https://scontent-fra.xx.fbcdn.net/v/t1.0-9/936142_10201056445990333_1855379326_n.jpg?oh=494eca52d6bd355c9cfb5594b2025947&oe=58F1C848" alt="Tal Garusi" width="100" height="100">
 <a href="https://github.com/moshena">
 <img src="https://i.imgsafe.org/35e0003.jpg" alt="Moshe Nagadi" width="100" height="100">
 
