@@ -1,4 +1,4 @@
-* [Home]
+
 * Materials
   * [Project Inception](https://github.com/moshena/flow-cham-scan-/wiki/Project-Inception)
 * Iterations
