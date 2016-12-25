@@ -19,8 +19,9 @@ Create a working plan and time schedule for each ingredients.
 2. Checking the system.
 
 ### Tools:
-StarUML - Class diagram for the system.
-algorithm - machine learning .
+1. StarUML - Class diagram for the system.
+2. MainAlgorithm - Machine learning.
+
 
 ### Sharing Code:
 We will use the GitHub platform to share our source codes and documentation of the project.
