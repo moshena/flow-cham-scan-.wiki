@@ -7,4 +7,4 @@
 
 * Manuals
   * [User Manual]()
-* [Team]()
+* [Team](https://github.com/moshena/flow-cham-scan-/wiki/Team)
